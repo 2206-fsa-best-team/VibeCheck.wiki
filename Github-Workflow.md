@@ -12,11 +12,11 @@ do work on slice
     git add .
     git commit -m “message”
 
-Writing commit messages
+**Writing commit messages**
 
 type (optional: scope) : summary in present tense #issueNumber
 
-Examples of types:
+**Examples of types:**
 
 feat: (new feature for the user, not a new feature for build script)
 
@@ -34,7 +34,7 @@ chore: (updating grunt tasks etc; no production code change)
 
 Examples commit messages: feat: improve performance with lazy load implementation for images chore: update npm dependency to latest version Fix bug preventing users from submitting the subscribe form
 
-if you need to edit your commit message
+**if you need to edit your commit message**
 
 git commit --amend -m "this commit message will replace the previous one" git push origin BRANCH-NAME --force - forcefully pushes this branch and replaces the remote version
 
@@ -52,7 +52,7 @@ above: example of what branches look like after merging with main
 
 This is now when you fix merge conflicts in VS code (they will be highlighted - you pick to keep your changes, or mains or a bit of both).
 
-if there are conflicts, then you will need to do the following after fixing them:
+**if there are conflicts, then you will need to do the following after fixing them:**
 
     git add .
     git merge --continue
