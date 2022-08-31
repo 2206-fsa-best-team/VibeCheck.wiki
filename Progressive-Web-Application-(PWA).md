@@ -33,4 +33,5 @@ The script for the service worker is in the body of the main html
 
 
 Once you have these steps completed, your app should be able to be used as a PWA. If you are still having issues, try running the lighthouse check for Progressive Web applications in your developer console to see what else is missing
+
 ![image](https://user-images.githubusercontent.com/4291769/187776222-6a2a295e-b783-447e-9359-a041c731f7fc.png)
