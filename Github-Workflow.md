@@ -3,9 +3,9 @@
     git pull origin main (is make sure main is up to date locally for you)
     git checkout -b <<branch_name>> (create your new branch to work on your component)
 
-Git branch Naming Conventions: story#/short-issue-description/issue#
+Git branch Naming Conventions: short-issue-description/issue#
 
-do work on slice
+do work on branch
 
 ### 2. Getting Ready to Merge
 
@@ -14,7 +14,7 @@ do work on slice
 
 **Writing commit messages**
 
-type (optional: scope) : summary in present tense #issueNumber
+type (optional: scope) : summary in present tense
 
 **Examples of types:**
 
