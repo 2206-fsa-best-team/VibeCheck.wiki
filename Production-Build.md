@@ -1,5 +1,5 @@
 # Node Server
-Normally when using 'Create React App', you would use a Static Server for production. But since our group used the Google Cloud Vision API, we needed to build out a custom backend for our app. An example of how to do so can be found at [this](https://create-react-app.dev/docs/deployment/#other-solutions) section of the 'Create React App' documentation. For testing locally through node server, you need to create the build file, and run the entry point file for your backend. 
+Normally when using 'Create React App', you would use a Static Server for production. But since our group used the Google Cloud Vision API, we needed to build out a custom backend for our app. An example of how to do so can be found at [this section](https://create-react-app.dev/docs/deployment/#other-solutions) of the 'Create React App' documentation. For testing locally through node server, you need to create the build file, and run the entry point file for your backend. 
 
 # Heroku
 In order to deploy to Heroku, you have have to create an account. Sign up can be found right [here](https://signup.heroku.com/). (Please note that Heroku's services will not be free come Nov. 28, 2022) 
