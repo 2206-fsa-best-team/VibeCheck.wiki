@@ -5,7 +5,7 @@ Normally when using 'Create React App', you would use a Static Server for produc
 In order to deploy to Heroku, you have have to create an account. Sign up can be found right [here](https://signup.heroku.com/). (Please note that Heroku's services will not be free come Nov. 28, 2022) 
 
 ## Deployment using CLI
-Originally, our group's projected was hosted from the main branch on one of our team member's local machines. Similar to how you would use git to push your branch to a remote repository, you can use git to push to Heroku. Detailed instructions can be found [here](https://devcenter.heroku.com/articles/git).
+Originally, our group's project was hosted from the main branch on one of our team member's local machines. Similar to how you would use git to push your branch to a remote repository, you can use git to push to Heroku. Detailed instructions can be found [here](https://devcenter.heroku.com/articles/git).
 
 ## Deployment through GitHub
 We figured it would more efficient if the remote repository would automatically deploy to Heroku with every merged pull request. Detailed instructions on how to set that up can be found right [here](https://devcenter.heroku.com/articles/github-integration). Fair warning: this process is not always seamless, so make sure someone is closely watching their Heroku logs to ensure their app is running smoothly.
