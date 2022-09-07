@@ -1,4 +1,5 @@
-Welcome to the vibeCheck wiki!
+# Welcome to the vibeCheck wiki!
+### Check out the links below
 
 * [Chakra UI](https://github.com/2206-fsa-best-team/VibeCheck/wiki/Chakra-UI)
 * [Github Workflow](https://github.com/2206-fsa-best-team/VibeCheck/wiki/Github-Workflow)
